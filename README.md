@@ -10,7 +10,7 @@ Three columns of the fact table (`speed_at_impact`, `alcohol_level` and `total_n
 
 ## Data model
 
-![Star schema of the data warehouse](star_schema.png)
+<img width="941" height="780" alt="star_schema" src="https://github.com/user-attachments/assets/237452f9-c2f9-4e91-be29-dc22f4601b03" />
 
 | Table            | Type      | What it holds                                                                                        | Columns                                                                                                                                                                                                          |
 | ---------------- | --------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
